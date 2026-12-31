@@ -30,9 +30,6 @@ I enjoy building practical software, automation scripts, and web tools—mostly 
 | Project | Description | Language |
 | :--- | :--- | :--- |
 | [residential-vpn-cleanup](https://github.com/mrezaei-dev/residential-vpn-cleanup) | Windows batch utility to stop and disable Residential VPN helper tasks and `sdk-agent` processes | Batch / PowerShell |
-| [NightLine](https://github.com/mrezaei-dev/NightLine) | Web project hosted on GitHub | JavaScript |
-| [dong-app](https://github.com/mrezaei-dev/dong-app) | Public repository | — |
-| [relay](https://github.com/mrezaei-dev/relay) | Public repository | — |
 
 ### Get in Touch
 
