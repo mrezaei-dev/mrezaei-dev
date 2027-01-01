@@ -29,6 +29,7 @@ I enjoy building practical software, automation scripts, and web tools—mostly 
 
 | Project | Description | Language |
 | :--- | :--- | :--- |
+| [vpn-region-sync](https://github.com/mrezaei-dev/vpn-region-sync) | Lightweight HTTPS-only Windows utility with a dark-mode WPF GUI to sync Time Zone and Country/Region with your active VPN | PowerShell / WPF |
 | [residential-vpn-cleanup](https://github.com/mrezaei-dev/residential-vpn-cleanup) | Windows batch utility to stop and disable Residential VPN helper tasks and `sdk-agent` processes | Batch / PowerShell |
 | [persian-latex-hw-template](https://github.com/mrezaei-dev/persian-latex-hw-template) | Persian XeLaTeX (`xepersian`) homework & report template with fonts, `tcolorbox`, BibTeX, and code listings | LaTeX / TeX |
 
